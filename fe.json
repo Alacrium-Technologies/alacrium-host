@@ -1,0 +1,5 @@
+{
+  "platform": "github:Alacrium-Technologies/alacrium-platform",
+  "description": "Ledgerline host app",
+  "tags": ["ledgerline", "host"]
+}

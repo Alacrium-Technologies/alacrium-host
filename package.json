@@ -1,0 +1,20 @@
+{
+  "name": "alacrium-host",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "site": "bun server.ts --site",
+    "start": "bun server.ts",
+    "smoke": "bun smoke.ts",
+    "typecheck": "tsgo --noEmit"
+  },
+  "dependencies": {
+    "@fe/compiler": "workspace:*",
+    "@fe/runtime": "workspace:*"
+  },
+  "devDependencies": {
+    "@alacrium/fe-sdk": "workspace:*",
+    "@playwright/test": "1.56.1",
+    "bun-types": "latest"
+  }
+}
