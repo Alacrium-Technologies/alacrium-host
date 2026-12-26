@@ -47,7 +47,7 @@ async function show() {
     await graph.visit(route);
     if (current !== generation) return;
     const screen = await load(route);
-    const sdk = await import("@alacrium/fe-sdk");
+    const sdk = await import("fe:sdk");
     if (current !== generation) return;
     toggle.disabled = false;
     sdk.setFailure(toggle.checked);
@@ -57,7 +57,7 @@ async function show() {
     const imports = Object.assign({}, ...Array.from(document.querySelectorAll('script[type="importmap"]'),
       script => JSON.parse(script.textContent!).imports));
     window.frameElement?.dispatchEvent(new CustomEvent("ledgerline:render", { detail: {
-      route, modules: { [name]: platform.modules[name] }, page: document.title, imports: { [name]: imports[name], "@alacrium/fe-sdk": imports["@alacrium/fe-sdk"] },
+      route, modules: { [name]: platform.modules[name] }, page: document.title, imports: { [name]: imports[name], "fe:sdk": imports["fe:sdk"] },
       exports: Object.keys(screen),
     } }));
   } catch (error) {

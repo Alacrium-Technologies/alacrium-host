@@ -61,7 +61,7 @@ export function mountGraph(container: HTMLElement) {
       runtime: ref + " declares " + Object.keys(entry.deps).join(", ") + ". fe resolves both.",
       map: name + " → " + (url ?? "waiting for the browser mapping"),
       cdn: "First visit 480 ms. Repeat visit 25 ms. Reload to reset.",
-      sdk: "Both screens import request and filters from @alacrium/fe-sdk.",
+      sdk: "Both screens import request and filters from fe:sdk.",
     };
     panel.querySelector("strong")!.textContent = label;
     panel.querySelector("p")!.textContent = info[id] ?? name + " exports render and imports " + Object.keys(entry.deps).join(", ") + ".";

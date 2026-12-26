@@ -13,7 +13,7 @@
     "@fe/runtime": "workspace:*"
   },
   "devDependencies": {
-    "@alacrium/fe-sdk": "workspace:*",
+    "fe:sdk": "workspace:*",
     "@playwright/test": "1.56.1",
     "bun-types": "latest"
   }
